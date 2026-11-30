@@ -1,0 +1,8 @@
+status: pending_owner_reference
+filename: null
+sha256: null
+source_units: null
+configuration: null
+body_axes_proposed: {x: forward, y: right, z: down}
+benchmark_to_body_transform: null
+fit_tolerance_mm: null
