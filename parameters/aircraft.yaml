@@ -1,0 +1,370 @@
+aircraft: CX-1
+revision: R000
+status: migration_draft
+records:
+- id: CX1-100
+  name: Aircraft exterior
+  original: Single-seat composite sport aircraft; pusher architecture; smooth tapered
+    aft fuselage; twin vertical stabilizers and rudders
+  qualification: Propulsion selection, exact dimensions and flight envelope TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-101
+  name: Nose/chines
+  original: F-22-inspired side chines extending to wing leading edge; smooth exterior
+    except intentional features
+  qualification: Preserve benchmark feature curves
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-120
+  name: Canopy
+  original: Low rounded acrylic dome; F-35-inspired frame; dome flush with frame and
+    frame flush with fuselage
+  qualification: Geometry and joint definition to extract
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-120-P01
+  name: Dome acrylic thickness
+  original: 0.25 in nominal
+  qualification: 6.35 mm
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 6.35
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-120-P02
+  name: Frame rim thickness
+  original: 1.00 in
+  qualification: 25.40 mm; confirm measurement direction
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 25.4
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-120-P03
+  name: Frame band height
+  original: 3.25 in (replaces 4.25 in)
+  qualification: 82.55 mm
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 82.55
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-110-P01
+  name: Fuselage nominal shell thickness
+  original: 0.25 in
+  qualification: 6.35 mm; conceptual envelope, not laminate schedule
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 6.35
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-111-P01
+  name: Continuous rectangular keel
+  original: 2 in tall × 4 in wide, nose to tail
+  qualification: 50.8 × 101.6 mm; structural form TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-112-P01
+  name: Bulkheads
+  original: '3: B1 near canopy trailing edge; B2 mid; B3 aft near 3/4 chord'
+  qualification: Exact stations TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-112-P02
+  name: Bulkhead nominal thickness
+  original: 2.00 in each
+  qualification: 50.8 mm; conceptual envelope
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 50.8
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-113-P01
+  name: Floor plates
+  original: '4: P1 nose–B1, P2 B1–B2, P3 B2–B3, P4 B3–tail'
+  qualification: Exact boundaries TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-113-P02
+  name: Floor plate nominal thickness
+  original: 1.00 in each, previously modeled solid
+  qualification: 25.4 mm; actual structural buildup TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 25.4
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-114
+  name: Seat
+  original: Integrated, moderately reclined, above keel near B1/B2
+  qualification: Pilot fit and restraint geometry TBD; latest reference dummy 6 ft
+    (1828.8 mm)
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-200
+  name: Wings
+  original: Straight rectangular planform intent; fixed span in flight; entire left/right
+    wings removable at fuselage root extensions for storage/transport
+  qualification: No folding, telescoping, or in-flight span change
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-200-P01
+  name: Individual removable wing span
+  original: Approximately 10 ft
+  qualification: 3048 mm approximate; not total aircraft span
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 3048
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-200-P02
+  name: Chord
+  original: Historical 5 ft
+  qualification: 1524 mm provisional; measure actual benchmark
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 1524
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-210
+  name: Permanent wing box
+  original: Fuselage-integrated channel accepts interleaving left/right main spar
+    extensions
+  qualification: Geometry, load paths, dimensions TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-220
+  name: Main spar interface
+  original: 'Sailplane-style interleaving extensions: left mates into right, both
+    seat in permanent wing box; two structural pins'
+  qualification: Pin spacing, diameter, materials, load transfer, retention and assembly
+    access TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-230
+  name: Secondary structure
+  original: Wing ribs, front/rear spar locating interfaces; carbon locating dowels
+    proposed
+  qualification: Dowel load-bearing capability not established; rib count/stations
+    and spar sizes TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-231
+  name: Removable connections
+  original: Quick-connect fuel and electrical interfaces at roots; dual connections
+    discussed
+  qualification: Number, redundancy, sealing, fail-safe behavior and allocation TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-240
+  name: Leading-edge slats
+  original: Near-full-span slats; conformal flush retracted pocket with smooth chamfered
+    aft transition; rounded main-wing nose; rounded/blunt underside of slat; trimmed
+    thin slat tail
+  qualification: Preserve airflow entry; do not infer slot gap, angle, stroke or track
+    path
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-240-P01
+  name: Slat coverage
+  original: Approx. 6 in root-side and 6 in tip-side allowances; historical wording
+    at root ambiguous
+  qualification: 152.4 mm each as legacy input; confirm datum and direction before
+    use
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-241-P01
+  name: Preliminary slat braces
+  original: 1 in tall × 0.5 in wide; 2–3 per span in visual model; curved to conform
+  qualification: 25.4 × 12.7 mm; illustrative only, not verified structural supports
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-250
+  name: Trailing-edge controls
+  original: 'Six locations: 2 outboard ailerons, 2 inboard wing flaps between rudders
+    and fuselage, 2 central fuselage trailing-edge surfaces'
+  qualification: Exact spans, chord fractions and hinge axes TBD; do not confuse location
+    count with actuator count
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-251
+  name: Central split brakes
+  original: Proposed linked upper/lower carbon-sandwich clamshell panels, one linear
+    actuator per assembly; pitch-control capability desired
+  qualification: Kinematic feasibility, redundancy and authority TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-251-P01
+  name: Lower-only camber mode
+  original: Desired lower panel deflection 15–50 degrees with upper held neutral
+  qualification: Proposed mode, not a flight limit; linkage design unresolved
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-300
+  name: Twin vertical rudders
+  original: Investigate centrally pivoted all-moving rudder/torque-tube topology versus
+    balanced hinged rudder; internal hardware preferred
+  qualification: Final selection, bearings, tabs, stability and actuator sizing TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-260
+  name: Fuel architecture
+  original: Center fuselage tank feeds engine; optional left/right wing tanks transfer
+    evenly and simultaneously into center tank
+  qualification: Tank capacity, usable volume, pumps/vents, monitoring, fire protection
+    and failure behavior TBD
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-400
+  name: Landing gear
+  original: Lightweight retractable gear; integrated oleo with spring/damping, shimmy
+    control and conformal flush fairing; central or bicycle gear with outriggers under
+    study
+  qualification: No final gear layout or design dimensions selected
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-500
+  name: Propulsion
+  original: Pusher prop; Hirth 3503 was earlier structural reference; alternative
+    engines studied
+  qualification: No final engine, propeller or mounting release
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+- id: CX1-130-P01
+  name: Width along curved surface arc
+  original: 'Width along curved surface arc: 20.00 in, centered'
+  qualification: 508.0 mm arc length, not projected width
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 508
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-130-P02
+  name: Total deployed height above surface
+  original: 'Total deployed height above surface: 3.50 in'
+  qualification: 88.90 mm
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 88.9
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-130-P03
+  name: Main perforated web height
+  original: 'Main perforated web height: 3.00 in'
+  qualification: 76.20 mm
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 76.2
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-130-P04
+  name: Web fore-aft thickness
+  original: 'Web fore-aft thickness: 0.50 in'
+  qualification: 12.70 mm
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 12.7
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-130-P05
+  name: Cap fore-aft thickness
+  original: 'Cap fore-aft thickness: 1.00 in'
+  qualification: 25.40 mm
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 25.4
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-130-P06
+  name: Two outer circular holes
+  original: 'Two outer circular holes: 2.00 in diameter each'
+  qualification: 50.80 mm
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 50.8
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
+- id: CX1-130-P07
+  name: One center circular hole
+  original: 'One center circular hole: 2.50 in diameter'
+  qualification: 63.50 mm
+  source: requirements/baseline.md#R000
+  status: legacy_intent
+  approved: null
+  verified: false
+  value: 63.5
+  unit: mm
+  value_origin: legacy arithmetic conversion; not measurement
